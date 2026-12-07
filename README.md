@@ -1,65 +1,76 @@
+<h1 align="center">Olá, eu sou o Henrique Batista 👋</h1>
 
-### PT-BR 
-## Olá, me chamo Henrique Batista 👋
-Desenvolvedor Full Stack, graduando em Engenharia de Software, com experiências profissionais em VueJs, ReactJs, Typescript, SequelizeORM, MySQL e AWS, atuando no desenvolvimento de aplicações web escaláveis e de alta performance.
-Formado pelo bootcamp de Desenvolvimento Web Full Stack pela Labenu, onde desenvolveu, individualmente e em equipe, projetos utilizando as principais tecnologias do desenvolvimento web, como HTML, CSS, Javascript, ReactJs (React Hooks, React Context), API REST, NodeJs, testes unitários (Jest), AWS, MySQL e TailwindCSS.
-
-
-- 📚 **Desenvolvedor Web Full Stack**
-- 🌱 Atualmente estou aprendendo **Java, AWS DevOps e CI/CD**
-
-### EN-US
-## Hi, my name is Henrique Batista 👋
-I am a Full Stack Developer and a Software Engineering undergraduate, with professional experience in Vue.js, React.js, TypeScript, Sequelize ORM, MySQL and AWS, working on the development of scalable, high-performance web applications.
-I graduated from Labenu’s Full Stack Web Development bootcamp, where I worked both individually and in teams on projects using core web development technologies such as HTML, CSS, JavaScript, React.js (React Hooks, React Context), REST APIs, Node.js, unit testing (Jest), AWS, MySQL, and Tailwind CS
-
-
-- 📚 Full Stack Web Developer
-- 🌱 Currently learning Java, AWS DevOps, and CI/CD
-
-### GitHub Overview
-<div align="center">
-  
-  <picture>
-    <img src="https://github-readme-stats.vercel.app/api?username=HenriqBatista&show_icons=true&theme=prussian" width="52%"  />
-  </picture>
-  
-<picture>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqBatista&layout=donut&show_icons=true&theme=prussian" width="36%" alt="My Top Langs"/>
-</picture>
-  
-  </div>
-
-## 
-### Languages and Tools:
-<div>
-  <div style="display: inline_block" align="center"><br>
-    <a href="https://git-scm.com/" target="_blank"><img align="center" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></a>
-    <a href="https://www.w3.org/html/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a>
-    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></a>
-    <a href="https://react.dev/" target="_blank"><img align="center" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"></a>
-<a href="https://reactrouter.com/en/main" target="_blank"><img align="center" height="40" width="40" src="https://seekicon.com/free-icon-download/react-router_1.png"></a>
-<a href="https://styled-components.com/" target="_blank"><img align="center" height="40" width="40" src="https://avatars.githubusercontent.com/u/20658825?s=200&v=4"></a>
-    <a href="https://www.typescriptlang.org/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/typescript/typescript-plain.svg"></a>
-    <a href="https://nodejs.org/en" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-plain.svg"></a>
-    <a href="https://tailwindcss.com/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/tailwindcss/tailwindcss-plain.svg"></a>
-    <a href="https://expressjs.com/pt-br/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/express/express-original.svg"></a>
-<a href="https://sqlite.org/index.html" target="_blank"><img align="center" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Sqlite-square-icon.svg/1200px-Sqlite-square-icon.svg.png"></a>
-<a href="https://www.mysql.com/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/mysql/mysql-original.svg"></a>
-<a href="https://jestjs.io/pt-BR/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/jest/jest-plain.svg"></a>
-<a href="https://aws.amazon.com/pt/free/" target="_blank"><img align="center" height="40" width="40" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AWS-Dark.svg"></a>
-    <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" align="center" width="40" height="40"/> </a>
-    </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" align="center" width="40" height="40"/> </a>
- <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="figma" align="center" width="40" height="40"/> </a>
-  </div>
-  
-</div>
-
-##
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href = "mailto:henriq.batista.veloso@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/henrique-batista-veloso" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<p align="center">
+  <b>Desenvolvedor Full Stack</b> · TypeScript · React · Vue · Node.js · AWS<br>
+  Graduando em Engenharia de Software
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/henrique-batista-veloso" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:henriq.batista.veloso@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+</p>
+
+---
+
+### 🇧🇷 Sobre mim
+
+Sou desenvolvedor Full Stack e trabalho com aplicações web escaláveis, do banco de dados ao deploy.
+
+- 💼 **No trabalho:** desenvolvo uma plataforma educacional em produção com **Vue 3 + Pinia** no front-end e **Node.js/Express + Sequelize + MySQL** no back-end. Também cuido de **Docker**, dos pipelines de **CI/CD no GitHub Actions**, de serviços **AWS** e de integrações com **IA (OpenAI)**.
+- 🚀 **Nos projetos pessoais:** uso **React 19, TypeScript, Tailwind CSS, Hono, Drizzle ORM e PostgreSQL** em monorepos com pnpm, com testes em **Vitest**.
+- 🎓 **Formação:** fiz o bootcamp Full Stack da **Labenu** e estou na graduação em Engenharia de Software.
+- 🌱 **Estudando agora:** Java, AWS DevOps e CI/CD.
+
+<details>
+<summary><b>🇺🇸 About me (English)</b></summary>
+<br>
+
+I'm a Full Stack Developer and a Software Engineering undergraduate. I build scalable web applications end to end, from the database to the deploy.
+
+- 💼 **At work:** I build a production education platform with **Vue 3 + Pinia** on the front end and **Node.js/Express + Sequelize + MySQL** on the back end. I also handle **Docker**, **CI/CD pipelines with GitHub Actions**, **AWS** services and **AI (OpenAI)** integrations.
+- 🚀 **Side projects:** **React 19, TypeScript, Tailwind CSS, Hono, Drizzle ORM and PostgreSQL** in pnpm monorepos, tested with **Vitest**.
+- 🎓 **Education:** Labenu Full Stack Web Development bootcamp; Software Engineering undergraduate.
+- 🌱 **Currently learning:** Java, AWS DevOps and CI/CD.
+
+</details>
+
+---
+
+### 🛠️ Tecnologias / Tech stack
+
+**Front-end**<br>
+<img src="https://skillicons.dev/icons?i=ts,js,react,vue,pinia,tailwind,vite,html,css" alt="Front-end" />
+
+**Back-end & banco de dados**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,mysql,postgres" alt="Back-end" />
+
+**DevOps & cloud**<br>
+<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,vercel,linux,git" alt="DevOps" />
+
+**Testes & ferramentas / Testing & tools**<br>
+<img src="https://skillicons.dev/icons?i=vitest,jest,cypress,postman,figma,blender" alt="Tools" />
+
+---
+
+### 🚀 Projetos em destaque / Featured projects
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| 💰 **[Finanças](https://projeto-financas-dusky.vercel.app)** | Controle financeiro compartilhado: contas, cartões, parcelas e recorrências, com **previsão de saldo dia a dia** e quanto ainda dá para gastar no mês. | React 19 · TanStack Router/Query · Hono · Drizzle · PostgreSQL · Better Auth · Vitest · pnpm monorepo |
+| 🧁 **[Confeitaria Dantara](https://confeitaria-dantara.vercel.app)** | Site e catálogo de uma confeitaria, com carrinho e notificações. | React 19 · Tailwind CSS · Radix UI · Framer Motion · GSAP |
+| 💬 **[Labeddit](https://labeddit-front-end-henrique.vercel.app)** | Rede social estilo Reddit, com posts, comentários e votos. Projeto integrador da Labenu. [Front](https://github.com/HenriqBatista/Labeddit-Front-End) · [Back](https://github.com/HenriqBatista/Labeddit-Back-End) | React · Node.js · Express · TypeScript · Knex · SQLite · JWT · Jest |
+| 🔴 **[Pokédex](https://projeto-pokedex-two.vercel.app)** | Pokédex consumindo a PokéAPI. [Repositório](https://github.com/HenriqBatista/projeto-react-apis) | React · React Router · Chakra UI · Styled Components |
+
+---
+
+### 📊 GitHub Overview
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+</p>
+
+<!-- Os cards acima são gerados pelo workflow .github/workflows/profile-summary-cards.yml e ficam salvos no próprio repositório, então não dependem de serviço externo para carregar. -->
