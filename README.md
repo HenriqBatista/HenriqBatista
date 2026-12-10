@@ -58,7 +58,7 @@ I'm a Full Stack Developer and a Software Engineering undergraduate. I build sca
 |---|---|---|
 | 💰 **[Finanças](https://projeto-financas-dusky.vercel.app)** | Controle financeiro compartilhado: contas, cartões, parcelas e recorrências, com **previsão de saldo dia a dia** e quanto ainda dá para gastar no mês. | React 19 · TanStack Router/Query · Hono · Drizzle · PostgreSQL · Better Auth · Vitest · pnpm monorepo |
 | 🧁 **[Confeitaria Dantara](https://confeitaria-dantara.vercel.app)** | Site e catálogo de uma confeitaria, com carrinho e notificações. | React 19 · Tailwind CSS · Radix UI · Framer Motion · GSAP |
-| 🥋 **[DSA Dojo](https://dsa-dojo-project.vercel.app)** | Plataforma para estudar estruturas de dados e algoritmos pelo **raciocínio**: trilhas por padrão, passos guiados, editor que roda TS e Python no navegador e tutor de IA socrático. [Repositório](https://github.com/HenriqBatista/dsa-dojo) | Next.js · TypeScript · Tailwind CSS · Monaco · Pyodide · FastAPI · PostgreSQL · Claude API |
+| 🧠 **[DSA Dojo](https://dsa-dojo-project.vercel.app)** | Plataforma para estudar estruturas de dados e algoritmos pelo **raciocínio**: trilhas por padrão, passos guiados, editor que roda TS e Python no navegador e tutor de IA socrático. [Repositório](https://github.com/HenriqBatista/dsa-dojo) | Next.js · TypeScript · Tailwind CSS · Monaco · Pyodide · FastAPI · PostgreSQL · Claude API |
 | 💬 **[Labeddit](https://labeddit-front-end-henrique.vercel.app)** | Rede social estilo Reddit, com posts, comentários e votos. Projeto integrador da Labenu. [Front](https://github.com/HenriqBatista/Labeddit-Front-End) · [Back](https://github.com/HenriqBatista/Labeddit-Back-End) | React · Node.js · Express · TypeScript · Knex · SQLite · JWT · Jest |
 
 ---
